@@ -9,7 +9,7 @@
 		"lint": "next lint"
 	},
 	"engines": {
-		"node": ">=18"
+		"node": "20.x"
 	},
 	"dependencies": {
 		"@emotion/react": "^11.9.0",
@@ -19,7 +19,7 @@
 		"@vercel/analytics": "^1.0.2",
 		"next": "12.1.6",
 		"react": "18.1.0",
-		"react-animate-on-scroll": "^2.1.5",
+		"react-animate-on-scroll": "^2.1.9",
 		"react-dom": "18.1.0",
 		"react-fast-marquee": "^1.6.0",
 		"react-lottie": "^1.2.3",
