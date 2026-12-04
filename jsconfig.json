@@ -1,0 +1,14 @@
+{
+	"compilerOptions": {
+		"ignoreDeprecations": "6.0",
+		"baseUrl": ".",
+		"paths": {
+			"@/components/*": ["components/*"],
+			"@/styles/*": ["styles/*"],
+			"@/helpers/*": ["helpers/*"],
+			"@/context/*": ["context/*"],
+			"@/public/*": ["public/*"],
+			"@/config/*": ["config/*"]
+		}
+	}
+}

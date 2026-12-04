@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <linearGradient id="bg6" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0a1a0f;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0d1f10;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg6)"/>
+  <!-- Phone mockup left -->
+  <rect x="30" y="20" width="210" height="420" rx="22" fill="#0a0f0a" stroke="#22c55e" stroke-width="2"/>
+  <rect x="45" y="35" width="180" height="390" rx="12" fill="#0d150d"/>
+  <!-- Phone status bar -->
+  <rect x="45" y="35" width="180" height="20" rx="12" fill="#0a110a"/>
+  <text x="135" y="50" font-family="Arial" font-size="8" fill="#64748b" text-anchor="middle">9:41 AM</text>
+  <!-- App header -->
+  <rect x="45" y="55" width="180" height="36" fill="#0d1f10"/>
+  <text x="135" y="77" font-family="Arial" font-size="13" fill="#22c55e" text-anchor="middle" font-weight="700">🌍 TerraQuest</text>
+  <!-- Map/learning screen -->
+  <rect x="45" y="91" width="180" height="130" fill="#0a150a"/>
+  <!-- Module cards -->
+  <rect x="55" y="100" width="160" height="40" rx="6" fill="#143014"/>
+  <text x="135" y="118" font-family="Arial" font-size="10" fill="#86efac" text-anchor="middle">🌱 Forest Ecosystems</text>
+  <text x="135" y="132" font-family="Arial" font-size="8" fill="#64748b" text-anchor="middle">Level 3 · 240 XP</text>
+  <rect x="55" y="148" width="160" height="40" rx="6" fill="#143014" opacity="0.6"/>
+  <text x="135" y="166" font-family="Arial" font-size="10" fill="#6ee7b7" text-anchor="middle">🌊 Ocean Conservation</text>
+  <text x="135" y="180" font-family="Arial" font-size="8" fill="#64748b" text-anchor="middle">Level 1 · Locked</text>
+  <!-- AI Chat -->
+  <rect x="45" y="225" width="180" height="130" fill="#0a150a"/>
+  <text x="135" y="244" font-family="Arial" font-size="9" fill="#64748b" text-anchor="middle">ECO ASSISTANT</text>
+  <rect x="55" y="250" width="130" height="28" rx="12" fill="#1a3020"/>
+  <text x="120" y="268" font-family="Arial" font-size="8" fill="#86efac">What is deforestation?</text>
+  <rect x="90" y="284" width="135" height="38" rx="8" fill="#143014"/>
+  <text x="158" y="299" font-family="Arial" font-size="8" fill="#6ee7b7" text-anchor="middle">Deforestation is clearing</text>
+  <text x="158" y="311" font-family="Arial" font-size="8" fill="#6ee7b7" text-anchor="middle">trees for agriculture...</text>
+  <!-- Bottom nav -->
+  <rect x="45" y="390" width="180" height="35" fill="#0a110a"/>
+  <text x="75" y="412" font-family="Arial" font-size="9" fill="#22c55e" text-anchor="middle">🏠</text>
+  <text x="115" y="412" font-family="Arial" font-size="9" fill="#22c55e" text-anchor="middle">📚</text>
+  <text x="155" y="412" font-family="Arial" font-size="9" fill="#22c55e" text-anchor="middle">🤖</text>
+  <text x="195" y="412" font-family="Arial" font-size="9" fill="#22c55e" text-anchor="middle">🏆</text>
+  <!-- Right: Gamification / Progress panel -->
+  <rect x="260" y="20" width="250" height="195" rx="8" fill="#0d1810" stroke="#16a34a" stroke-width="1"/>
+  <text x="385" y="48" font-family="Arial" font-size="12" fill="#86efac" text-anchor="middle" font-weight="700">🏆 Player Progress</text>
+  <text x="280" y="75" font-family="Arial" font-size="11" fill="#64748b">Level</text>
+  <text x="380" y="75" font-family="Arial" font-size="18" fill="#22c55e" font-weight="800">12</text>
+  <text x="280" y="100" font-family="Arial" font-size="11" fill="#64748b">Total XP</text>
+  <text x="380" y="100" font-family="Arial" font-size="14" fill="#86efac" font-weight="700">3,840 XP</text>
+  <text x="280" y="125" font-family="Arial" font-size="11" fill="#64748b">Badges</text>
+  <text x="380" y="125" font-family="Arial" font-size="14" fill="#fbbf24">🌱 🌊 ♻️</text>
+  <!-- XP Bar -->
+  <text x="280" y="150" font-family="Arial" font-size="10" fill="#64748b">Level Progress</text>
+  <rect x="280" y="156" width="210" height="10" rx="4" fill="#1a2d1a"/>
+  <rect x="280" y="156" width="158" height="10" rx="4" fill="#22c55e" opacity="0.8"/>
+  <text x="496" y="165" font-family="monospace" font-size="9" fill="#86efac">75%</text>
+  <text x="280" y="185" font-family="Arial" font-size="9" fill="#374151">React Native · Firebase · Context API · iOS · Android</text>
+  <!-- Tech Stack -->
+  <rect x="260" y="230" width="250" height="130" rx="8" fill="#0d1810" stroke="#1e3a2a" stroke-width="1"/>
+  <text x="385" y="255" font-family="Arial" font-size="12" fill="#86efac" text-anchor="middle" font-weight="600">Tech Stack</text>
+  <rect x="280" y="265" width="95" height="22" rx="4" fill="#1a2d1a"/>
+  <text x="327" y="280" font-family="Arial" font-size="10" fill="#86efac" text-anchor="middle">React Native</text>
+  <rect x="385" y="265" width="105" height="22" rx="4" fill="#1a2d1a"/>
+  <text x="437" y="280" font-family="Arial" font-size="10" fill="#86efac" text-anchor="middle">Firebase</text>
+  <rect x="280" y="295" width="85" height="22" rx="4" fill="#1e2d1a"/>
+  <text x="322" y="310" font-family="Arial" font-size="10" fill="#6ee7b7" text-anchor="middle">OpenAI API</text>
+  <rect x="373" y="295" width="85" height="22" rx="4" fill="#1e2d1a"/>
+  <text x="415" y="310" font-family="Arial" font-size="10" fill="#6ee7b7" text-anchor="middle">Context API</text>
+  <rect x="280" y="325" width="60" height="22" rx="4" fill="#1a2d1a"/>
+  <text x="310" y="340" font-family="Arial" font-size="10" fill="#86efac" text-anchor="middle">iOS</text>
+  <rect x="348" y="325" width="75" height="22" rx="4" fill="#1a2d1a"/>
+  <text x="385" y="340" font-family="Arial" font-size="10" fill="#86efac" text-anchor="middle">Android</text>
+  <!-- Features list -->
+  <rect x="525" y="20" width="250" height="340" rx="8" fill="#0d1810" stroke="#1e3a2a" stroke-width="1"/>
+  <text x="650" y="48" font-family="Arial" font-size="12" fill="#86efac" text-anchor="middle" font-weight="600">Key Features</text>
+  <text x="545" y="75" font-family="Arial" font-size="11" fill="#6ee7b7">🤖  AI Eco Assistant (OpenAI)</text>
+  <text x="545" y="98" font-family="Arial" font-size="11" fill="#6ee7b7">📚  Categorised Learning Modules</text>
+  <text x="545" y="121" font-family="Arial" font-size="11" fill="#6ee7b7">🏆  Gamified XP &amp; Achievement Badges</text>
+  <text x="545" y="144" font-family="Arial" font-size="11" fill="#6ee7b7">🔥  Progress Tracking (Levels)</text>
+  <text x="545" y="167" font-family="Arial" font-size="11" fill="#6ee7b7">🔊  Audio Controls</text>
+  <text x="545" y="190" font-family="Arial" font-size="11" fill="#6ee7b7">☁️  Firebase Backend</text>
+  <text x="545" y="213" font-family="Arial" font-size="11" fill="#6ee7b7">📱  iOS &amp; Android Cross-platform</text>
+  <!-- Bottom -->
+  <rect x="30" y="385" width="745" height="2" fill="#22c55e" rx="1" opacity="0.5"/>
+  <text x="30" y="420" font-family="Arial" font-size="13" fill="#475569">TERRAQUEST — ECO EDUCATION APP</text>
+  <text x="30" y="440" font-family="Arial" font-size="10" fill="#334155">React Native · Firebase · OpenAI · Gamification · iOS &amp; Android</text>
+</svg>

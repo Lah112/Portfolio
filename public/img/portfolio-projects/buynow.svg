@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <linearGradient id="bg10" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0a0f1e;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1a1030;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg10)"/>
+  <!-- Phone mockup -->
+  <rect x="20" y="10" width="210" height="430" rx="24" fill="#0a0a14" stroke="#6d28d9" stroke-width="2"/>
+  <rect x="34" y="25" width="182" height="400" rx="14" fill="#0d0d1a"/>
+  <!-- Status bar -->
+  <rect x="34" y="25" width="182" height="20" rx="14" fill="#09090f"/>
+  <text x="125" y="39" font-family="Arial" font-size="8" fill="#64748b" text-anchor="middle">9:41  ●●●  WiFi</text>
+  <!-- App header -->
+  <rect x="34" y="45" width="182" height="40" fill="#1a0d2e"/>
+  <text x="125" y="62" font-family="Arial" font-size="13" fill="#a78bfa" text-anchor="middle" font-weight="700">BuyNow</text>
+  <text x="125" y="77" font-family="Arial" font-size="8" fill="#64748b" text-anchor="middle">🛍 Your Cart · 3 items</text>
+  <!-- Product list -->
+  <rect x="38" y="90" width="174" height="52" rx="6" fill="#12101f" stroke="#2d1f4a" stroke-width="0.5"/>
+  <rect x="44" y="96" width="36" height="36" rx="4" fill="#1f1545"/>
+  <text x="62" y="120" font-family="Arial" font-size="14" text-anchor="middle">📱</text>
+  <text x="90" y="108" font-family="Arial" font-size="9" fill="#f1f5f9">Samsung Galaxy A54</text>
+  <text x="90" y="122" font-family="Arial" font-size="9" fill="#a78bfa">Rs. 85,000</text>
+  <text x="90" y="135" font-family="monospace" font-size="8" fill="#64748b">Qty: 1</text>
+  <rect x="38" y="148" width="174" height="52" rx="6" fill="#12101f" stroke="#2d1f4a" stroke-width="0.5"/>
+  <rect x="44" y="154" width="36" height="36" rx="4" fill="#1f1545"/>
+  <text x="62" y="178" font-family="Arial" font-size="14" text-anchor="middle">🎧</text>
+  <text x="90" y="166" font-family="Arial" font-size="9" fill="#f1f5f9">Sony WH-1000XM5</text>
+  <text x="90" y="180" font-family="Arial" font-size="9" fill="#a78bfa">Rs. 42,500</text>
+  <text x="90" y="193" font-family="monospace" font-size="8" fill="#64748b">Qty: 2</text>
+  <rect x="38" y="206" width="174" height="52" rx="6" fill="#12101f" stroke="#2d1f4a" stroke-width="0.5"/>
+  <rect x="44" y="212" width="36" height="36" rx="4" fill="#1f1545"/>
+  <text x="62" y="236" font-family="Arial" font-size="14" text-anchor="middle">⌚</text>
+  <text x="90" y="224" font-family="Arial" font-size="9" fill="#f1f5f9">Apple Watch SE</text>
+  <text x="90" y="238" font-family="Arial" font-size="9" fill="#a78bfa">Rs. 55,000</text>
+  <text x="90" y="251" font-family="monospace" font-size="8" fill="#64748b">Qty: 1</text>
+  <!-- Total -->
+  <rect x="38" y="268" width="174" height="36" rx="6" fill="#1a0d2e" stroke="#6d28d9" stroke-width="1"/>
+  <text x="55" y="291" font-family="Arial" font-size="11" fill="#94a3b8">Total:</text>
+  <text x="205" y="291" font-family="Arial" font-size="13" fill="#c4b5fd" text-anchor="end" font-weight="700">Rs. 225,000</text>
+  <!-- Checkout -->
+  <rect x="38" y="314" width="174" height="32" rx="6" fill="#6d28d9"/>
+  <text x="125" y="334" font-family="Arial" font-size="12" fill="#fff" text-anchor="middle" font-weight="700">CHECKOUT →</text>
+  <!-- Bottom nav -->
+  <rect x="34" y="393" width="182" height="32" fill="#09090f"/>
+  <text x="62" y="413" font-family="Arial" font-size="11" text-anchor="middle">🏠</text>
+  <text x="99" y="413" font-family="Arial" font-size="11" text-anchor="middle">🔍</text>
+  <text x="136" y="413" font-family="Arial" font-size="11" text-anchor="middle">🛒</text>
+  <text x="173" y="413" font-family="Arial" font-size="11" text-anchor="middle">👤</text>
+  <!-- Right: DB Schema mockup -->
+  <rect x="250" y="20" width="250" height="180" rx="8" fill="#0d0d1a" stroke="#2d1f4a" stroke-width="1"/>
+  <text x="375" y="46" font-family="monospace" font-size="12" fill="#c4b5fd" text-anchor="middle">SQLite Schema</text>
+  <!-- Table: users -->
+  <rect x="265" y="56" width="100" height="90" rx="4" fill="#12101f" stroke="#6d28d9" stroke-width="1"/>
+  <rect x="265" y="56" width="100" height="20" rx="4" fill="#1a0d2e"/>
+  <text x="315" y="70" font-family="monospace" font-size="9" fill="#c4b5fd" text-anchor="middle" font-weight="700">users</text>
+  <text x="275" y="88" font-family="monospace" font-size="8" fill="#f59e0b">🔑 user_id</text>
+  <text x="275" y="102" font-family="monospace" font-size="8" fill="#94a3b8">username</text>
+  <text x="275" y="116" font-family="monospace" font-size="8" fill="#94a3b8">email</text>
+  <text x="275" y="130" font-family="monospace" font-size="8" fill="#94a3b8">password_hash</text>
+  <!-- Table: products -->
+  <rect x="385" y="56" width="100" height="90" rx="4" fill="#12101f" stroke="#6d28d9" stroke-width="1"/>
+  <rect x="385" y="56" width="100" height="20" rx="4" fill="#1a0d2e"/>
+  <text x="435" y="70" font-family="monospace" font-size="9" fill="#c4b5fd" text-anchor="middle" font-weight="700">products</text>
+  <text x="395" y="88" font-family="monospace" font-size="8" fill="#f59e0b">🔑 product_id</text>
+  <text x="395" y="102" font-family="monospace" font-size="8" fill="#94a3b8">name</text>
+  <text x="395" y="116" font-family="monospace" font-size="8" fill="#94a3b8">price</text>
+  <text x="395" y="130" font-family="monospace" font-size="8" fill="#94a3b8">stock_qty</text>
+  <!-- Relation line -->
+  <line x1="365" y1="100" x2="385" y2="100" stroke="#6d28d9" stroke-width="1" stroke-dasharray="3 2"/>
+  <text x="265" y="165" font-family="monospace" font-size="9" fill="#374151">SQLite · Room DB · Kotlin · Java</text>
+  <!-- Features panel -->
+  <rect x="250" y="215" width="250" height="195" rx="8" fill="#0d0d1a" stroke="#2d1f4a" stroke-width="1"/>
+  <text x="375" y="241" font-family="Arial" font-size="12" fill="#c4b5fd" text-anchor="middle" font-weight="600">App Features</text>
+  <text x="265" y="265" font-family="Arial" font-size="11" fill="#a78bfa">🛍  Shopping Cart &amp; Checkout</text>
+  <text x="265" y="287" font-family="Arial" font-size="11" fill="#a78bfa">👤  User Account Management</text>
+  <text x="265" y="309" font-family="Arial" font-size="11" fill="#a78bfa">🔍  Product Browse &amp; Search</text>
+  <text x="265" y="331" font-family="Arial" font-size="11" fill="#a78bfa">💾  SQLite Local Storage</text>
+  <text x="265" y="353" font-family="Arial" font-size="11" fill="#a78bfa">📱  Native Android UI</text>
+  <text x="265" y="390" font-family="monospace" font-size="9" fill="#374151">Kotlin · Java · Android SDK · SQLite</text>
+  <!-- Tech panel -->
+  <rect x="516" y="20" width="264" height="390" rx="8" fill="#0d0d1a" stroke="#2d1f4a" stroke-width="1"/>
+  <text x="648" y="48" font-family="Arial" font-size="13" fill="#c4b5fd" text-anchor="middle" font-weight="700">BuyNow Android App</text>
+  <text x="648" y="68" font-family="Arial" font-size="10" fill="#64748b" text-anchor="middle">Native Android · Kotlin · Java · SQLite</text>
+  <!-- Architecture diagram -->
+  <rect x="535" y="82" width="225" height="30" rx="4" fill="#1a0d2e"/>
+  <text x="648" y="101" font-family="Arial" font-size="11" fill="#c4b5fd" text-anchor="middle">UI Layer (XML Layouts)</text>
+  <line x1="648" y1="112" x2="648" y2="128" stroke="#6d28d9" stroke-width="1.5"/>
+  <rect x="535" y="128" width="225" height="30" rx="4" fill="#1a0d2e" opacity="0.8"/>
+  <text x="648" y="147" font-family="Arial" font-size="11" fill="#a78bfa" text-anchor="middle">ViewModel / Activity</text>
+  <line x1="648" y1="158" x2="648" y2="174" stroke="#6d28d9" stroke-width="1.5"/>
+  <rect x="535" y="174" width="225" height="30" rx="4" fill="#1a0d2e" opacity="0.6"/>
+  <text x="648" y="193" font-family="Arial" font-size="11" fill="#8b5cf6" text-anchor="middle">Repository / DAO</text>
+  <line x1="648" y1="204" x2="648" y2="220" stroke="#6d28d9" stroke-width="1.5"/>
+  <rect x="535" y="220" width="225" height="30" rx="4" fill="#1a0d2e" opacity="0.4"/>
+  <text x="648" y="239" font-family="Arial" font-size="11" fill="#7c3aed" text-anchor="middle">SQLite Database</text>
+  <!-- Stack tags -->
+  <text x="535" y="278" font-family="Arial" font-size="11" fill="#94a3b8">Tech Stack:</text>
+  <rect x="535" y="286" width="68" height="22" rx="4" fill="#1a0d2e"/>
+  <text x="569" y="301" font-family="Arial" font-size="10" fill="#c4b5fd" text-anchor="middle">Kotlin</text>
+  <rect x="611" y="286" width="52" height="22" rx="4" fill="#1a0d2e"/>
+  <text x="637" y="301" font-family="Arial" font-size="10" fill="#c4b5fd" text-anchor="middle">Java</text>
+  <rect x="671" y="286" width="75" height="22" rx="4" fill="#1a0d2e"/>
+  <text x="708" y="301" font-family="Arial" font-size="10" fill="#c4b5fd" text-anchor="middle">Android SDK</text>
+  <rect x="535" y="316" width="58" height="22" rx="4" fill="#1e1a2e"/>
+  <text x="564" y="331" font-family="Arial" font-size="10" fill="#a78bfa" text-anchor="middle">SQLite</text>
+  <rect x="601" y="316" width="145" height="22" rx="4" fill="#1e1a2e"/>
+  <text x="673" y="331" font-family="Arial" font-size="10" fill="#a78bfa" text-anchor="middle">Room Persistence Lib</text>
+  <!-- Bottom -->
+  <rect x="516" y="380" width="264" height="2" fill="#6d28d9" rx="1" opacity="0.6"/>
+  <text x="535" y="410" font-family="Arial" font-size="11" fill="#475569">BUYNOW – ANDROID SHOPPING APP</text>
+  <text x="535" y="428" font-family="Arial" font-size="9" fill="#334155">Native Android · Kotlin · Java · SQLite · CRUD</text>
+</svg>

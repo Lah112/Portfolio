@@ -1,0 +1,225 @@
+{
+	"id": "enus",
+	"navbarMenu": {
+		"labelHome": "HOME",
+		"labelServices": "EXPERTISE",
+		"labelAboutMe": "ABOUT ME",
+		"labelPortifolio": "PROJECTS",
+		"labelExperience": "EXPERIENCE",
+		"labelContact": "CONTACT"
+	},
+	"landingPage": {
+		"apresentationText": "Hello, I'm",
+		"firstTypeText": "Lahiru Kanishka",
+		"resumeText": "Software Engineer with 2+ years of experience building, securing, and supporting enterprise Java/Spring Boot applications in live telecom environments, alongside full-stack and AI/ML delivery.",
+		"buttonText": "Learn more"
+	},
+	"servicesOffer": {
+		"title": "Core Engineering Expertise",
+		"subtitle": "Delivering resilient backend systems, telecom charging pipelines, and explainable AI solutions built for production reliability",
+		"cards": {
+			"development": {
+				"title": "ENTERPRISE BACKEND",
+				"contentText": "Designing and securing scalable Java (8/17/21) & Spring Boot services with Spring Security, Hibernate, RBAC, and REST/SOAP API integrations."
+			},
+			"seo": {
+				"title": "TELECOM OSS/BSS",
+				"contentText": "Building Diameter Gy Online Charging System (OCS) flows, CDR mediation, rating, and monthly billing reconciliation backed by Oracle 21c & PL/SQL."
+			},
+			"ux": {
+				"title": "AI & DEEP LEARNING",
+				"contentText": "Developing real-time computer vision, NLP, and speech models using PyTorch, TensorFlow, MediaPipe, LSTM, Whisper, LoRA, ONNX, Grad-CAM, and SHAP."
+			},
+			"branding": {
+				"title": "FULL-STACK WEB APPS",
+				"contentText": "Building responsive web applications and operational dashboards with React.js, Next.js, FastAPI, Flask, Streamlit, ASP.NET Core, and JSP/Servlets."
+			},
+			"consultancy": {
+				"title": "DATABASE & PL/SQL",
+				"contentText": "Architecting high-integrity relational and NoSQL data workflows across Oracle 21c, MySQL, PostgreSQL, MS SQL, and MongoDB with SQL validation."
+			},
+			"mobile_devlopment": {
+				"title": "MOBILE DEVELOPMENT",
+				"contentText": "Creating cross-platform React Native (iOS & Android) and native Kotlin/Java Android apps integrated with Firebase, SQLite, and AI assistants."
+			},
+			"chatbot": {
+				"title": "CLOUD & CI/CD DEVOPS",
+				"contentText": "AWS Certified Cloud Practitioner experienced in Docker containerisation, Jenkins CI/CD pipelines, Git workflows, and Linux/Bash automation."
+			},
+			"support": {
+				"title": "PRODUCTION SUPPORT & RCA",
+				"contentText": "Proactive alarm and log monitoring, root cause analysis across API and database layers, JUnit/Mockito testing, and zero-disruption incident recovery."
+			}
+		}
+	},
+	"aboutMePage": {
+		"title": "About me",
+		"paragraph_one": "I am a Software Engineer based in Colombo, Sri Lanka, with 2+ years of experience building, securing, and supporting enterprise Java/Spring Boot applications in a live telecom environment (Mobitel), alongside full-stack and AI/ML delivery.",
+		"paragraph_two": "I spent 18 months in Mobitel's production environment handling backend enhancements, REST/SOAP integrations, RBAC and encryption security, SQL billing reconciliation, incident root cause analysis, and Linux/Jenkins deployments, followed by AI/ML engineering and data preprocessing work at Gamage Recruiters.",
+		"paragraph_three": "I hold a BSc (Hons) in Information Technology specialising in Software Engineering from SLIIT (Second Class Division) and am an AWS Certified Cloud Practitioner (CLF-C02). My research on a Transformer-Based AI System for Real-Time Two-Way Deaf–Hearing Communication (Suvana) has been accepted at ICAC 2026 and in the COMDEM journal.",
+		"github_card": {
+			"bio": "Software Engineer · Java / Spring Boot, Telecom OSS/BSS, Full-Stack & Deep Learning (ICAC 2026 / COMDEM).",
+			"followers": "Followers",
+			"following": "Following",
+			"repos": "Repos",
+			"experienceLabel": "Years Exp",
+			"projectsLabel": "Projects",
+			"certsLabel": "Certs"
+		},
+		"alt_dev_img": "Lahiru Kanishka — Software Engineer",
+		"stats": {
+			"stat_1": "Years of experience in enterprise, full-stack & AI engineering",
+			"stat_2": "Production & engineering projects spanning telecom, AI/ML & mobile",
+			"stat_3": "Months supporting live telecom production systems at Mobitel",
+			"stat_4": "Industry certifications across AWS, IBM, Linux Foundation & Cisco"
+		}
+	},
+	"portifolioPage": {
+		"title": "Projects",
+		"subtitle": "Explore my engineering, telecom, full-stack, and AI/deep-learning projects",
+		"labelFilter": "ALL",
+		"createdLabel": "Timeline",
+		"sourceCodeLabel": "Code",
+		"demoLabel": "Demo",
+		"closeLabel": "Close",
+		"projects": {
+			"id_1": {
+				"title": "SUVANA – SRI LANKAN SIGN LANGUAGE PLATFORM",
+				"description": "Sri Lanka's first Transformer-based real-time bidirectional AI communication platform bridging Deaf and hearing communities. Built a MediaPipe + stacked LSTM sign-to-text module, Whisper-based Sinhala speech-to-sign translation with LoRA fine-tuning and an animated avatar, plus intelligent sound recognition and accessibility alerts. Research accepted at ICAC 2026 & COMDEM."
+			},
+			"id_2": {
+				"title": "TELECHARGE OSS/BSS SIMULATOR",
+				"description": "Personal telecom charging and mediation platform simulating end-to-end OSS/BSS processes: Diameter Gy credit-control Online Charging System (OCS) flows, a CDR mediation pipeline (parsing, deduplication, rating, Oracle 21c & PL/SQL persistence), a React + FastAPI KPI/alarm monitoring dashboard, and Dockerized Linux/Bash operational automation."
+			},
+			"id_3": {
+				"title": "AI RADIOLOGIST: PNEUMONIA DETECTION",
+				"description": "Deep-learning second-opinion system classifying chest X-rays as Normal or Pneumonia via DenseNet-121 transfer learning fine-tuned on 5,200+ annotated samples (CrossEntropyLoss, Adam with LR scheduler). Includes custom Grad-CAM heatmap overlays for explainable predictions, confidence scores, and a custom-themed Streamlit UI."
+			},
+			"id_4": {
+				"title": "AI BANK CUSTOMER CHURN PREDICTION",
+				"description": "Interactive Streamlit web application predicting customer churn likelihood from demographics, financial behaviour, and account activity. Uses a Logistic Regression classifier with feature scaling and label encoding, paired with SHAP explainability and interactive Plotly 3D feature-impact graphs in an HSBC-style branded UI."
+			},
+			"id_5": {
+				"title": "SMART RESUME ANALYZER",
+				"description": "Intelligent AI/NLP resume screening application that extracts candidate details from CVs, evaluates profiles against job requirements using NLP text processing and Scikit-learn ML models, and generates relevance scores and candidate rankings via Flask and MySQL."
+			},
+			"id_6": {
+				"title": "TERRAQUEST – ECO EDUCATION MOBILE APP",
+				"description": "Cross-platform React Native (iOS & Android) mobile application blending AI with environmental education. Features an OpenAI-powered ecological assistant for sustainability Q&A, categorised learning modules, gamified progress (points, achievement badges, levels), Context API state management, Firebase backend, and audio controls."
+			},
+			"id_7": {
+				"title": "CREDIT CARD VALIDATOR",
+				"description": "ASP.NET Core web application that validates credit card numbers in real time using the Luhn algorithm across multiple card formats, exposing clean C# REST APIs for front-end validation."
+			},
+			"id_8": {
+				"title": "THANUWA – WEB APPLICATION",
+				"description": "Full-featured Java web application built with JSP, Servlets, HTML, CSS, and JavaScript implementing complete CRUD workflows, user account management, and administrative controls."
+			},
+			"id_9": {
+				"title": "PARKX – PARKING MANAGEMENT APPLICATION",
+				"description": "Database-backed web application engineered with PHP, MySQL, HTML, CSS, and JavaScript delivering core operational workflows, structured data management, and user-facing features."
+			},
+			"id_10": {
+				"title": "BUYNOW – ANDROID APPLICATION",
+				"description": "Native Android application built with Kotlin, Java, and SQLite featuring user account management, end-to-end shopping workflows, and local relational database integration."
+			}
+		}
+	},
+	"experiencePage": {
+		"title": "Experience & Credentials",
+		"subtitle": "My professional career, academic degree, peer-reviewed research publication, and technical certifications",
+		"timeline": {
+			"labelPosition": "Role",
+			"labelTitle": "Title",
+			"labelCompany": "Company",
+			"labelCategory": "Category",
+			"labelInstitution": "Institution",
+			"labelHighlights": "Highlights",
+			"labelTech": "Technologies",
+			"labelBachelorDegree": "Bachelor's Degree",
+			"labelResearch": "Research Publication",
+			"labelCertification": "Certifications"
+		}
+	},
+	"faq": {
+		"title": "Frequently Asked Questions",
+		"subtitle": "Quick answers about my engineering background, technical stack, and availability",
+		"questions": [
+			{
+				"id": 1,
+				"question": "What is your core engineering specialization?",
+				"answer": "My core strength is enterprise backend development in Java (8/17/21) and Spring Boot (MVC, Data, Security, Hibernate), REST/SOAP integrations, Oracle 21c / PL-SQL, and Linux production support—complemented by full-stack Python/React development and applied AI/ML."
+			},
+			{
+				"id": 2,
+				"question": "What telecom experience do you have?",
+				"answer": "I worked for 18 months in Mobitel's live telecom production environment supporting messaging and account-management platforms, resolving mSMS Premier monthly billing discrepancies, and securing APIs. I also engineered the TeleCharge OSS/BSS Simulator featuring Diameter Gy online charging, CDR mediation, rating, and billing."
+			},
+			{
+				"id": 3,
+				"question": "What AI and Machine Learning technologies do you work with?",
+				"answer": "I build deep-learning, computer vision, and NLP systems using PyTorch, TensorFlow, Scikit-learn, MediaPipe, OpenCV, LSTM/CNN, Transformers, Whisper, LoRA, ONNX, and explainability tools like Grad-CAM and SHAP."
+			},
+			{
+				"id": 4,
+				"question": "Tell me about your published research.",
+				"answer": "I co-authored 'Transformer-Based AI System for Real-Time Two-Way Deaf–Hearing Communication' (the Suvana Sri Lankan Sign Language platform), which has been accepted at the ICAC 2026 International Conference and in Computer and Decision Making: An International Journal (COMDEM)."
+			},
+			{
+				"id": 5,
+				"question": "What cloud, DevOps, and testing tools do you use?",
+				"answer": "I am an AWS Certified Cloud Practitioner (CLF-C02) and work regularly with Docker, Jenkins CI/CD, Git/GitHub, Maven, Linux/Bash automation, JUnit, Mockito, and Postman."
+			},
+			{
+				"id": 6,
+				"question": "How can I contact you for Software Engineering or AI/ML opportunities?",
+				"answer": "You can reach me directly by email at lahiru.kanishka.chamara@gmail.com, on LinkedIn (linkedin.com/in/kanishka-raterala-b12b00257), or via phone/WhatsApp at (+94) 716787335."
+			}
+		]
+	},
+	"contactPage": {
+		"title": "Contact Me",
+		"subtitle": "Open to Software Engineering, Enterprise Backend, Telecom OSS/BSS, and AI/ML opportunities — let's connect",
+		"infoTitle": "Get in Touch",
+		"infoDescription": "Feel free to reach out directly via email, phone, WhatsApp, or LinkedIn, or send a message using the form.",
+		"emailLabel": "Email",
+		"phoneLabel": "Phone / WhatsApp",
+		"locationLabel": "Location",
+		"copyLabel": "Copy",
+		"copiedLabel": "Copied!",
+		"formTitle": "Send a Message",
+		"nameLabel": "Your Name",
+		"namePlaceholder": "Enter your name",
+		"emailFieldLabel": "Your Email",
+		"emailPlaceholder": "you@example.com",
+		"subjectLabel": "Subject",
+		"subjectPlaceholder": "Project inquiry, role, or collaboration",
+		"messageLabel": "Message",
+		"messagePlaceholder": "Write your message here...",
+		"sendEmailButton": "Send via Email",
+		"sendWhatsappButton": "Send via WhatsApp",
+		"validationError": "Please fill in your name, a valid email address, and your message.",
+		"successBanner": "Your message draft is ready! If your email app didn't open automatically, you can copy the message below or use WhatsApp."
+	},
+	"footer": {
+		"labelNavigation": {
+			"title": "NAVIGATION",
+			"labelHome": "Home",
+			"labelServices": "Expertise",
+			"labelAboutMe": "About me",
+			"labelPortifolio": "Projects",
+			"labelExperience": "Experience",
+			"labelContact": "Contact"
+		},
+		"labelSourceCode": {
+			"title": "CONNECT"
+		},
+		"labelTechs": {
+			"title": "BUILT WITH"
+		},
+		"labelStats": {
+			"title": "CREDENTIALS"
+		},
+		"labelBuildVersion": "Version"
+	}
+}

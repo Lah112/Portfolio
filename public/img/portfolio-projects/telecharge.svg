@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0f1623;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1a2540;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#2563eb;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#06b6d4;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <!-- Background -->
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <!-- Grid lines -->
+  <line x1="0" y1="90" x2="800" y2="90" stroke="#1e3a5f" stroke-width="1"/>
+  <line x1="0" y1="180" x2="800" y2="180" stroke="#1e3a5f" stroke-width="0.5"/>
+  <line x1="0" y1="270" x2="800" y2="270" stroke="#1e3a5f" stroke-width="0.5"/>
+  <line x1="0" y1="360" x2="800" y2="360" stroke="#1e3a5f" stroke-width="0.5"/>
+  <line x1="160" y1="0" x2="160" y2="450" stroke="#1e3a5f" stroke-width="0.5"/>
+  <line x1="320" y1="0" x2="320" y2="450" stroke="#1e3a5f" stroke-width="0.5"/>
+  <line x1="480" y1="0" x2="480" y2="450" stroke="#1e3a5f" stroke-width="0.5"/>
+  <line x1="640" y1="0" x2="640" y2="450" stroke="#1e3a5f" stroke-width="0.5"/>
+  <!-- Top bar -->
+  <rect width="800" height="40" fill="#0d1830"/>
+  <circle cx="20" cy="20" r="6" fill="#ef4444"/>
+  <circle cx="38" cy="20" r="6" fill="#f59e0b"/>
+  <circle cx="56" cy="20" r="6" fill="#22c55e"/>
+  <text x="80" y="25" font-family="monospace" font-size="13" fill="#64748b">TeleCharge OSS/BSS Simulator — Dashboard</text>
+  <!-- KPI Cards row -->
+  <rect x="30" y="60" width="160" height="80" rx="6" fill="#0d1f3c" stroke="#1e40af" stroke-width="1"/>
+  <text x="50" y="85" font-family="Arial" font-size="11" fill="#64748b" font-weight="600">ACTIVE SESSIONS</text>
+  <text x="50" y="118" font-family="Arial" font-size="28" fill="#3b82f6" font-weight="700">4,821</text>
+  <rect x="210" y="60" width="160" height="80" rx="6" fill="#0d1f3c" stroke="#0e7490" stroke-width="1"/>
+  <text x="230" y="85" font-family="Arial" font-size="11" fill="#64748b" font-weight="600">CDRs PROCESSED</text>
+  <text x="230" y="118" font-family="Arial" font-size="28" fill="#06b6d4" font-weight="700">128K</text>
+  <rect x="390" y="60" width="160" height="80" rx="6" fill="#0d1f3c" stroke="#166534" stroke-width="1"/>
+  <text x="410" y="85" font-family="Arial" font-size="11" fill="#64748b" font-weight="600">OCS SUCCESS RATE</text>
+  <text x="410" y="118" font-family="Arial" font-size="28" fill="#22c55e" font-weight="700">99.8%</text>
+  <rect x="570" y="60" width="160" height="80" rx="6" fill="#0d1f3c" stroke="#92400e" stroke-width="1"/>
+  <text x="590" y="85" font-family="Arial" font-size="11" fill="#64748b" font-weight="600">ALARMS</text>
+  <text x="590" y="118" font-family="Arial" font-size="28" fill="#f59e0b" font-weight="700">3</text>
+  <!-- Chart area -->
+  <rect x="30" y="160" width="460" height="200" rx="6" fill="#0d1830" stroke="#1e3a5f" stroke-width="1"/>
+  <text x="50" y="185" font-family="Arial" font-size="12" fill="#94a3b8" font-weight="600">Diameter Gy OCS Traffic (CCR/CCA)</text>
+  <polyline points="60,330 110,310 160,295 210,320 260,280 310,260 360,275 410,250 460,240 510,255" fill="none" stroke="#3b82f6" stroke-width="2.5"/>
+  <polyline points="60,340 110,335 160,320 210,338 260,310 310,295 360,308 410,290 460,282 510,285" fill="none" stroke="#06b6d4" stroke-width="2" stroke-dasharray="4 2"/>
+  <text x="50" y="355" font-family="monospace" font-size="10" fill="#475569">CCR</text>
+  <line x1="65" y1="351" x2="95" y2="351" stroke="#3b82f6" stroke-width="2"/>
+  <text x="100" y="355" font-family="monospace" font-size="10" fill="#475569">CCA</text>
+  <line x1="115" y1="351" x2="145" y2="351" stroke="#06b6d4" stroke-width="2" stroke-dasharray="4 2"/>
+  <!-- Right panel: Tech stack -->
+  <rect x="510" y="160" width="260" height="200" rx="6" fill="#0d1830" stroke="#1e3a5f" stroke-width="1"/>
+  <text x="530" y="185" font-family="Arial" font-size="12" fill="#94a3b8" font-weight="600">Tech Stack</text>
+  <rect x="530" y="195" width="90" height="24" rx="4" fill="#1e3a5f"/>
+  <text x="575" y="211" font-family="Arial" font-size="11" fill="#93c5fd" text-anchor="middle">Java 21</text>
+  <rect x="630" y="195" width="110" height="24" rx="4" fill="#1e3a5f"/>
+  <text x="685" y="211" font-family="Arial" font-size="11" fill="#93c5fd" text-anchor="middle">Spring Boot</text>
+  <rect x="530" y="227" width="100" height="24" rx="4" fill="#0e2d4a"/>
+  <text x="580" y="243" font-family="Arial" font-size="11" fill="#67e8f9" text-anchor="middle">Oracle 21c</text>
+  <rect x="640" y="227" width="80" height="24" rx="4" fill="#0e2d4a"/>
+  <text x="680" y="243" font-family="Arial" font-size="11" fill="#67e8f9" text-anchor="middle">PL/SQL</text>
+  <rect x="530" y="259" width="80" height="24" rx="4" fill="#1a2d1a"/>
+  <text x="570" y="275" font-family="Arial" font-size="11" fill="#86efac" text-anchor="middle">React</text>
+  <rect x="620" y="259" width="100" height="24" rx="4" fill="#1a2d1a"/>
+  <text x="670" y="275" font-family="Arial" font-size="11" fill="#86efac" text-anchor="middle">FastAPI</text>
+  <rect x="530" y="291" width="80" height="24" rx="4" fill="#2a1a1a"/>
+  <text x="570" y="307" font-family="Arial" font-size="11" fill="#fca5a5" text-anchor="middle">Docker</text>
+  <rect x="620" y="291" width="100" height="24" rx="4" fill="#2a1a1a"/>
+  <text x="670" y="307" font-family="Arial" font-size="11" fill="#fca5a5" text-anchor="middle">MongoDB</text>
+  <!-- Bottom bar -->
+  <rect x="30" y="380" width="740" height="2" fill="url(#accent)" rx="1"/>
+  <text x="30" y="430" font-family="Arial" font-size="13" fill="#475569">TELECHARGE</text>
+  <text x="30" y="447" font-family="Arial" font-size="10" fill="#334155">OSS/BSS · TELECOM · Diameter Gy · OCS Charging Simulator</text>
+</svg>
