@@ -414,7 +414,7 @@ export default function LayoutTemplate({ children }) {
 					<NavDivider />
 				</NavbarOptionContainer>
 
-				{/* ── Right controls: GitHub · LinkedIn · theme ── */}
+				{/* ── Right controls: GitHub · LinkedIn · Research Article · theme ── */}
 				<RightControls>
 					<Fade top delay={380} duration={250}>
 						<SocialIconBtn
@@ -443,6 +443,22 @@ export default function LayoutTemplate({ children }) {
 					</Fade>
 
 					<Fade top delay={460} duration={250}>
+						<SocialIconBtn
+							href="https://www.researchsquare.com/article/rs-11538389/v1"
+							target="_blank"
+							rel="noreferrer"
+							aria-label={language.portifolioPage.researchArticleLabel}
+							title={language.portifolioPage.researchArticleLabel}
+						>
+							<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" xmlns="http://www.w3.org/2000/svg">
+								<path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+								<path d="M14 2v6h6M8 13h8M8 17h8" />
+							</svg>
+							<span className="label">{language.portifolioPage.researchArticleLabel}</span>
+						</SocialIconBtn>
+					</Fade>
+
+					<Fade top delay={500} duration={250}>
 						<SwitchThemeButton />
 					</Fade>
 				</RightControls>

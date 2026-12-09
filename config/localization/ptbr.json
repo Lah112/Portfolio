@@ -77,6 +77,8 @@
 		"createdLabel": "Criado em",
 		"sourceCodeLabel": "Código",
 		"demoLabel": "Demo",
+		"researchArticleLabel": "Artigo de pesquisa",
+		"deployedProjectLabel": "Projeto publicado",
 		"projects": {
 			"id_1": {
 				"title": "SISTEMA DE IRRIGAÇÃO AUTOMÁTICO",

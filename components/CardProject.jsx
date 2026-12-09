@@ -205,7 +205,7 @@ const Card = styled.div`
 	}
 `;
 
-export default function CardProject({ title, description, typeProject, techs, createdAt, liveDemoUrl, sourceCodeLink, imageSourcePath, bannerIcon, handleModal }) {
+export default function CardProject({ title, description, typeProject, techs, createdAt, liveDemoUrl, liveDemoLabel, sourceCodeLink, imageSourcePath, bannerIcon, handleModal }) {
 	const { language } = useContext(SettingsContext);
 
 	return (
@@ -264,9 +264,9 @@ export default function CardProject({ title, description, typeProject, techs, cr
 			<div className="content-padding">
 				<div className="container-buttons">
 					{liveDemoUrl != null && (
-						<a href={liveDemoUrl} target="_blank" rel="noreferrer" aria-label="Live demo">
+						<a href={liveDemoUrl} target="_blank" rel="noreferrer" aria-label={liveDemoLabel || language.portifolioPage.demoLabel}>
 							<ExternalLinkOutline />
-							<span>{language.portifolioPage.demoLabel}</span>
+							<span>{liveDemoLabel || language.portifolioPage.demoLabel}</span>
 						</a>
 					)}
 

@@ -238,8 +238,9 @@ export default function Portifolio() {
 				id: 1,
 				title: language.portifolioPage.projects.id_1.title,
 				description: language.portifolioPage.projects.id_1.description,
-				liveDemoUrl: null,
-				imageSourcePath: "/img/portfolio-projects/suvana.png",
+				liveDemoUrl: "https://suvana.help/",
+				liveDemoLabel: language.portifolioPage.deployedProjectLabel,
+				imageSourcePath: "/img/portfolio-projects/suwana.png",
 				bannerIcon: <Robot />,
 				techs: [
 					<Tooltip toolTipText="Python">
@@ -259,7 +260,7 @@ export default function Portifolio() {
 				title: language.portifolioPage.projects.id_2.title,
 				description: language.portifolioPage.projects.id_2.description,
 				liveDemoUrl: null,
-				imageSourcePath: "/img/portfolio-projects/telecharge.svg",
+				imageSourcePath: "/img/portfolio-projects/telecharge.jpeg",
 				bannerIcon: <Oracle />,
 				techs: [
 					<Tooltip toolTipText="Java 21 & Spring Boot">
@@ -291,7 +292,7 @@ export default function Portifolio() {
 				title: language.portifolioPage.projects.id_3.title,
 				description: language.portifolioPage.projects.id_3.description,
 				liveDemoUrl: null,
-				imageSourcePath: "/img/portfolio-projects/ai-radiologist.svg",
+				imageSourcePath: "/img/portfolio-projects/ai-radiologist.jpeg",
 				bannerIcon: <Robot />,
 				techs: [
 					<Tooltip toolTipText="Python">
@@ -311,7 +312,7 @@ export default function Portifolio() {
 				title: language.portifolioPage.projects.id_4.title,
 				description: language.portifolioPage.projects.id_4.description,
 				liveDemoUrl: null,
-				imageSourcePath: "/img/portfolio-projects/bank-churn.svg",
+				imageSourcePath: "/img/portfolio-projects/bank-churn.jpeg",
 				bannerIcon: <Python />,
 				techs: [
 					<Tooltip toolTipText="Python">
@@ -357,7 +358,7 @@ export default function Portifolio() {
 				title: language.portifolioPage.projects.id_6.title,
 				description: language.portifolioPage.projects.id_6.description,
 				liveDemoUrl: null,
-				imageSourcePath: "/img/portfolio-projects/terraquest.svg",
+				imageSourcePath: "/img/portfolio-projects/terraquest.jpeg",
 				bannerIcon: <ReactLogo />,
 				techs: [
 					<Tooltip toolTipText="React Native">
@@ -386,7 +387,7 @@ export default function Portifolio() {
 				title: language.portifolioPage.projects.id_7.title,
 				description: language.portifolioPage.projects.id_7.description,
 				liveDemoUrl: null,
-				imageSourcePath: "/img/portfolio-projects/credit-card-validator.svg",
+				imageSourcePath: "/img/portfolio-projects/credit-card-validator.jpeg",
 				bannerIcon: <Api />,
 				techs: [
 					<Tooltip toolTipText="ASP.NET Core REST API">
@@ -406,7 +407,7 @@ export default function Portifolio() {
 				title: language.portifolioPage.projects.id_8.title,
 				description: language.portifolioPage.projects.id_8.description,
 				liveDemoUrl: null,
-				imageSourcePath: "/img/portfolio-projects/thanuwa.svg",
+				imageSourcePath: "/img/portfolio-projects/thanuwa.jpeg",
 				bannerIcon: <Java />,
 				techs: [
 					<Tooltip toolTipText="Java / JSP / Servlets">
@@ -432,7 +433,7 @@ export default function Portifolio() {
 				title: language.portifolioPage.projects.id_9.title,
 				description: language.portifolioPage.projects.id_9.description,
 				liveDemoUrl: null,
-				imageSourcePath: "/img/portfolio-projects/parkx.svg",
+				imageSourcePath: "/img/portfolio-projects/parkx.jpeg",
 				bannerIcon: <Mysql />,
 				techs: [
 					<Tooltip toolTipText="MySQL">
@@ -510,6 +511,7 @@ export default function Portifolio() {
 							techs={project.techs}
 							createdAt={project.created_at}
 							liveDemoUrl={project.liveDemoUrl}
+							liveDemoLabel={project.liveDemoLabel}
 							imageSourcePath={project.imageSourcePath}
 							bannerIcon={project.bannerIcon}
 							sourceCodeLink={project.sourceCodeLink}

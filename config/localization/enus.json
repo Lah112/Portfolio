@@ -81,6 +81,8 @@
 		"createdLabel": "Timeline",
 		"sourceCodeLabel": "Code",
 		"demoLabel": "Demo",
+		"researchArticleLabel": "Research Article",
+		"deployedProjectLabel": "Deployed Project",
 		"closeLabel": "Close",
 		"projects": {
 			"id_1": {
