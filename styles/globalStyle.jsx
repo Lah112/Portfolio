@@ -14,6 +14,7 @@ html, body, :root {
     min-height: 100%;    
     scroll-behavior: smooth;
     overflow-x: hidden;
+    background: ${(props) => props.theme.colors.backgroundPage};
   }  
 
   ::selection {

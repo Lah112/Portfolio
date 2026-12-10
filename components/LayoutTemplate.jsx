@@ -8,6 +8,7 @@ import Fade from "react-reveal/Fade";
 // Components
 import SwitchThemeButton from "@/components/SwitchThemeButton";
 import profile from "@/config/profile";
+import PortfolioChatbot from "@/components/PortfolioChatbot";
 
 // Context
 import { SettingsContext } from "@/context/SettingsContext";
@@ -473,6 +474,7 @@ export default function LayoutTemplate({ children }) {
 			<Main>
 				<ContainerPage>{children}</ContainerPage>
 			</Main>
+			<PortfolioChatbot />
 		</>
 	);
 }
