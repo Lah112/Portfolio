@@ -31,13 +31,19 @@ export default async function handler(req, res) {
 		return res.status(400).json({ error: "A user message is required." });
 	}
 
+	const forwardedHost = req.headers["x-forwarded-host"] || req.headers.host;
+	const forwardedProtocol = req.headers["x-forwarded-proto"] || "https";
+	const siteUrl =
+		process.env.NEXT_PUBLIC_SITE_URL ||
+		(forwardedHost ? `${forwardedProtocol}://${forwardedHost}` : "http://localhost:3000");
+
 	try {
 		const response = await fetch("https://openrouter.ai/api/v1/chat/completions", {
 			method: "POST",
 			headers: {
 				Authorization: `Bearer ${apiKey}`,
 				"Content-Type": "application/json",
-				"HTTP-Referer": process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000",
+				"HTTP-Referer": siteUrl,
 				"X-Title": "Lahiru Kanishka Portfolio",
 			},
 			body: JSON.stringify({
